@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/otp", "destination": "/api/otp.js" }
+  ]
+}
